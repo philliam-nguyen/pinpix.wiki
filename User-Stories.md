@@ -57,5 +57,41 @@
     * I can see recently uploaded pictures.
       * So that I can enjoy art that people like.
 
+## Editing Image Post
+* As a logged in user, I want to be able to edit the description of an image post .
+  * While I'm on `/images/:imageId` page:
+    * I can click a button to that will allow me to edit my image's description and tags.
+      * So that I can make changes when I feel like it.
 
+## Delete Image Post
+* As a logged in user, I want to be able to edit the description of an image post .
+  * While I'm on `/images/:imageId` page:
+    * I can click a button to that will allow me to delete my image.
+      * So that I can remove images when I feel like it's not appropriate for the website.
+
+# Collections
+
+## Create Collections
+* As a logged in user, I want to group my collections together.
+  * While I'm on `/collections`:
+    * I want to group a collection.
+      * So that I can share art and different aesthetics with people.
+
+## Viewing Image Post
+* As a logged in _or_ logged out user, I want to be able to see most recently uploaded pictures.
+  * While I'm on `/explore` page:
+    * I can see recently uploaded pictures.
+      * So that I can enjoy art that people like.
+
+## Editing Image Post
+* As a logged in user, I want to be able to edit the description of an image post .
+  * While I'm on `/images/:imageId` page:
+    * I can click a button to that will allow me to edit my image's description and tags.
+      * So that I can make changes when I feel like it.
+
+## Delete Image Post
+* As a logged in user, I want to be able to edit the description of an image post .
+  * While I'm on `/images/:imageId` page:
+    * I can click a button to that will allow me to delete my image.
+      * So that I can remove images when I feel like it's not appropriate for the website.
 
