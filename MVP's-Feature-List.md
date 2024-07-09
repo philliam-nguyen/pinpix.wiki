@@ -11,3 +11,6 @@
 # Bonus Features
 ## Likes
 * Logged-in users can like and unlike images and collections
+## Groups
+* Logged-in users can join and un-join groups
+* Logged-in users can view collections for their groups and create, edit, delete, group collection that they own.
