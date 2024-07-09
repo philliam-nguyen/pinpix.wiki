@@ -42,3 +42,20 @@
   * While on any page of the site:
     * I can click on my profile picture.
       * So that I can view the information that I have for PinPix.
+
+# Images
+
+## Create Image Post
+* As a logged in user, I want a button to add a new image.
+  * While I'm anywhere on the website:
+    * I can upload an image and enter details about it.
+      * So that I can share art and different aesthetics with people.
+
+## Viewing Image Post
+* As a logged in _or_ logged out user, I want to be able to see most recently uploaded pictures.
+  * While I'm on `/explore` page:
+    * I can see recently uploaded pictures.
+      * So that I can enjoy art that people like.
+
+
+
