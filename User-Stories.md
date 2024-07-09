@@ -58,7 +58,7 @@
       * So that I can enjoy art that people like.
 
 ## Editing Image Post
-* As a logged in user, I want to be able to edit the description of an image post .
+* As a logged in user, I want to be able to edit the description of an image post.
   * While I'm on `/images/:imageId` page:
     * I can click a button to that will allow me to edit my image's description and tags.
       * So that I can make changes when I feel like it.
@@ -74,24 +74,24 @@
 ## Create Collections
 * As a logged in user, I want to group my collections together.
   * While I'm on `/collections`:
-    * I want to group a collection.
-      * So that I can share art and different aesthetics with people.
+    * I can click a button to create a new collection of images.
+      * So that I can group images together based on vibes.
 
-## Viewing Image Post
-* As a logged in _or_ logged out user, I want to be able to see most recently uploaded pictures.
-  * While I'm on `/explore` page:
-    * I can see recently uploaded pictures.
-      * So that I can enjoy art that people like.
+## Viewing Collections
+* As a logged in _or_ logged out user, I want to see collections of images.
+  * While I'm on `/collections` page:
+    * I can see a list of collections I've made.
+      * So that I can enjoy art of the same genre/vibe.
 
-## Editing Image Post
-* As a logged in user, I want to be able to edit the description of an image post .
-  * While I'm on `/images/:imageId` page:
-    * I can click a button to that will allow me to edit my image's description and tags.
-      * So that I can make changes when I feel like it.
+## Editing Collections
+* As a logged in user, I want to be able to edit the title and tag of my collection.
+  * While I'm on `/collection/:collectionId` page:
+    * I can click a button to that will allow me to edit my collection's title and tags.
+      * So that I can change it if I feel differently about my collection.
 
 ## Delete Image Post
 * As a logged in user, I want to be able to edit the description of an image post .
-  * While I'm on `/images/:imageId` page:
-    * I can click a button to that will allow me to delete my image.
-      * So that I can remove images when I feel like it's not appropriate for the website.
+  * While I'm on `/collection/:collectionId` or `/collection` page:
+    * I can click a button to that will allow me to delete my collection.
+      * So that I can remove the collection if I'm not feeling that collection anymore.
 
